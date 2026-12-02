@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment | Bake &amp; Brew</title>
+<meta name="description" content="Contact Bake & Brew for pickup orders and inquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="container">
+  <a class="logo" href="index.html">Bake <span>&amp;</span> Brew</a>
+  <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="product.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="cart.html">Cart <span class="cart-count" aria-label="items in cart">0</span></a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="page-title"><h2>Payment</h2><p>Review your order and pay securely</p></div>
+<section class="block"><div class="container" id="pay-box"><div class="pay-wrap">
+  <div class="panel"><h3>Order summary</h3><div id="pay-summary"></div></div>
+  <div class="panel">
+    <h3>Pay with <span id="pay-method"></span></h3>
+    <p class="demo-badge">Demo mode: no real payment is taken. Do not enter real card details.</p>
+    <p id="pay-error" class="error" role="alert" hidden></p>
+    <form id="pay-form">
+      <div id="card-fields">
+        <label for="number">Card number</label><input id="number" name="number" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242">
+        <div class="row2"><div><label for="expiry">Expiry</label><input id="expiry" name="expiry" placeholder="MM/YY" autocomplete="cc-exp"></div>
+        <div><label for="cvc">CVC</label><input id="cvc" name="cvc" inputmode="numeric" maxlength="4" autocomplete="cc-csc"></div></div>
+      </div>
+      <div id="wallet-fields" hidden>
+        <label for="wallet"><span id="wallet-name"></span> mobile number</label><input id="wallet" name="wallet" type="tel" placeholder="09123456789">
+      </div>
+      <button class="btn-full" type="submit">Pay now</button>
+    </form>
+    <p><small><a href="cart.html">← Back to cart</a></small></p>
+  </div>
+</div></div></section></main>
+<footer class="site">
+  <p class="foot-nav"><a href="index.html">Home</a> · <a href="product.html">Menu</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="cart.html">Cart</a> · <a href="login.html">Log in</a> · <a href="signup.html">Sign up</a></p>
+  <p>&copy; 2026 Bake &amp; Brew. All rights reserved.</p>
+  <p><a href="mailto:bake&brew@gmail.com">bake&brew@gmail.com</a></p>
+</footer>
+</body>
+</html>
